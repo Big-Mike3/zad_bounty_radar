@@ -1,6 +1,6 @@
 const express = require('express');
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 10000;
 const bountyRoutes = require('./routes/bountyRoutes');
 
 // Middleware for parsing JSON
